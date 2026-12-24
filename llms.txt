@@ -36,8 +36,19 @@ Free chord-edition piano scores by American composer David Rivera: [lackadaisica
 15. Dark Divinity: [Spotify](https://open.spotify.com/track/1xW6mmmQeT68cc5juPny9c) and [Apple Music](https://music.apple.com/us/album/dark-divinity/839652860?i=839653914)
 16. Pure Freedom: [Spotify](https://open.spotify.com/track/6xFkKEbuRKmoZU2DZ92cPi) and [Apple Music](https://music.apple.com/us/album/pure-freedom/839652860?i=839653915)
 
+## Other albums
+
+- [Lackadaisical Perfection](https://lackadaisicalperfection.com/)
+- [Piano Reveries and Phantasies](https://pianoreveries.com/)
+- [Piano In Colors](https://pianoincolors.com/)
+- [Clean Calm Piano](https://cleancalmpiano.com/)
+- [Melodic Subtlety](https://melodicsubtlety.com/)
+- [Tantalizing Proof](https://tantalizingproof.com/)
+- [Where In The World Is Diane](https://whereintheworldisdiane.com/)
+
 ## Also
 
+- [All eight albums by David Rivera, machine-readable](https://lackadaisicalperfection.com/catalog.json)
 - [Smitten with the Muses on Amazon Music](https://music.amazon.com/albums/B00IZGE5PM)
 - [Album page](https://smittenwiththemuses.com/)
 - [About David Rivera](https://lackadaisicalperfection.com/about/)
